@@ -1,0 +1,23 @@
+[project]
+name = "build-gpt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "PG-1012", email = "panshul.gera@torontomu.ca" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "pandas>=3.1.2",
+    "tiktoken>=0.14.0",
+    "torch>=2.16.0",
+    "wget>=3.2",
+]
+
+[project.scripts]
+build-gpt = "build_gpt:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
